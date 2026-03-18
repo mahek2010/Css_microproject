@@ -27,8 +27,8 @@ export default function DateTime({ movie, onNext, onBack }) {
 
       <div className="dt-layout">
         {/* Movie card */}
-        <div className="dt-movie-card" style={{ background: movie?.bg || 'linear-gradient(135deg,#4c1d95,#831843)' }}>
-          <div className="dt-movie-bg">{movie?.emoji || '🎬'}</div>
+        <div className="dt-movie-card" style={{ backgroundImage: `url(${movie?.poster})` || 'linear-gradient(135deg,#4c1d95,#831843)', backgroundSize: 'cover' }}>
+          <div className="dt-movie-bg">{movie?.emoji}</div>
           <div className="dt-movie-overlay" />
           <div className="dt-movie-info">
             <div className="dt-movie-title">{movie?.title || 'Doctor Strange'}</div>
